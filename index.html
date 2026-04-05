@@ -125,6 +125,55 @@
     <input type="submit" value="Enviar">
     <input type="reset" value="Borrar">
 </form>
+<br>
+<br>
+<form>
+    <fieldset>
+        <legend>Formulario con distintos controles</legend>
+        <label for="texto">Ingrese texto: </label>
+        <input type="text" name="texto" placeholder="Aca va tu texto">
+        <br>
+        <label for="pass">Contraseña </label>
+        <input type="password" name="pass" id="pass">
+        <br>
+        <label for="edad"> Edad: </label>
+        <input type="number" name="edad" id="edad" min="0" max="99" step="2">
+        <br>
+
+
+    </fieldset>
+     <fieldset>
+            <legend>Género</legend>
+            <input type="radio" name="radios" id="fem" value="opcion1">
+            <label for="fem">Femenino</label>
+            <br>
+            <input type="radio" name="radios" id="masc" value="opcion2">
+            <label for="masc">Masculino</label>
+            <br>
+     </fieldset>
+     <fieldset>
+        <legend>Intereses</legend>
+        <input type="checkbox" name="check1" id="check1">
+        <label for="check1">Café</label>
+        <br>
+        <input type="checkbox" name="check2" id="check2">
+        <label for="check2">Mate</label>
+        <br>
+        <input type="checkbox" name="check3" id="check3">
+        <label for="check3">Ambas</label>
+        <br>
+     </fieldset>
+     <fieldset>
+            <legend>Select</legend>
+            <label for="selector">Seleccionar opcion</label>
+            <select name="selector" id="selector">
+                <option value="0" disabled selected>Elija una opcion</option>
+                <option value="1">Gatos</option>
+                <option value="2">Perros</option>
+                <option value="3">Ninguno</option>
+            </select>
+        </fieldset>
+</form>
 
 </body>
 
